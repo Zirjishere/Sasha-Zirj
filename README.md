@@ -179,8 +179,6 @@
 ### - Updated wireframe set (Q4 CRUD redesign) will be added to our Canva wireframe file and reflected in repository updates.
 ### - Existing base wireframe link: https://www.canva.com/design/DAG3rU7xYkQ/16J2xB3DaShDjryoDM4VPw/edit
 
-### Submission and Repository Note
-### This proposal section is now part of `README.md` under the required heading **“FINAL MODIFICATION PROPOSAL.”**
-### The GitHub project repository maintained by both members will be submitted in KHub so our teacher can access files, implementation updates, and documentation for Quarter 4 final modifications.
+
 
 
