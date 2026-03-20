@@ -118,4 +118,69 @@
 ### - README.md proposal is complete and submitted
 ### - GitHub repository is updated with all changes
 
+---
+
+# FINAL MODIFICATION PROPOSAL
+
+## 4th Quarter FINAL MODIFICATIONS
+
+### Purpose
+### The final modification for StudyMate is to implement a complete Full CRUD process for user-saved data in localStorage. While Create and Read are already present in earlier versions (saving and displaying profile/goals data), this quarter focuses on fully integrating Update and Delete so users can manage their information more effectively and keep their study data accurate over time.
+
+### How it will be used
+### - Users will still create their profile and goals from the Sign Up page (Create).
+### - Saved data will continue to be shown on My Profile and My Goals pages (Read).
+### - Users will be able to edit previously saved information through update buttons/forms on Profile and Goals pages (Update).
+### - Users will be able to remove specific saved entries (example: a goal item) or clear/reset profile-goal data with confirmation prompts (Delete).
+### - All changes will sync immediately to localStorage and re-render on the page so users can instantly see updates.
+
+### Data Management Design (localStorage Update and Remove)
+### 1. Update Flow
+### - Add an **Edit Profile** action on `7-MyProfile.html` to modify name, grade level, favorite subjects, and study preferences.
+### - Add an **Update Goals** action on `8-MyGoals.html` to edit goal text, target hours, and completion status.
+### - On submit, JavaScript will:
+###   - Read current object from localStorage
+###   - Modify only selected fields
+###   - Save the updated object back using the same storage keys
+###   - Refresh visible content on related pages
+
+### 2. Delete Flow
+### - Add delete controls for removable items (example: per-goal remove button).
+### - Add a **Reset Data / Clear Profile** button to remove all saved user data when needed.
+### - Before deleting, show a confirmation message to prevent accidental data loss.
+### - On confirm, JavaScript will remove selected key(s) from localStorage and update the UI state (empty-state messages/cards).
+
+### 3. Full CRUD Mapping in StudyMate
+### - **Create:** Sign Up form saves new data to localStorage
+### - **Read:** Profile and Goals pages display saved data
+### - **Update:** Edit/Update buttons modify saved data
+### - **Delete:** Remove goal/reset profile buttons delete saved data
+
+### Updated Wireframes (for implementation)
+### Existing pages to be redesigned:
+### - `7-MyProfile.html`
+###   - Add/Edit mode toggle
+###   - Editable input fields in profile card
+###   - Save Changes + Cancel buttons
+###   - Reset/Clear profile data button
+### - `8-MyGoals.html`
+###   - Editable goals list
+###   - Update goals button
+###   - Delete button per goal item
+###   - Empty-state design when no goals are saved
+
+### Optional new support page:
+### - `9-ManageData.html` (optional)
+###   - Central page for reviewing, editing, and deleting all stored user data
+###   - Quick action buttons for update/delete operations
+###   - Confirmation modal/section for destructive actions
+
+### Wireframe reference
+### - Updated wireframe set (Q4 CRUD redesign) will be added to our Canva wireframe file and reflected in repository updates.
+### - Existing base wireframe link: https://www.canva.com/design/DAG3rU7xYkQ/16J2xB3DaShDjryoDM4VPw/edit
+
+### Submission and Repository Note
+### This proposal section is now part of `README.md` under the required heading **“FINAL MODIFICATION PROPOSAL.”**
+### The GitHub project repository maintained by both members will be submitted in KHub so our teacher can access files, implementation updates, and documentation for Quarter 4 final modifications.
+
 
